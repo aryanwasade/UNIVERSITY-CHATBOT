@@ -1,0 +1,142 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "category": "General",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good afternoon",
+        "Is there anyone?",
+        "Hi there"
+      ],
+      "responses": [
+        "Hello! I am the University Assistant. How can I help you today?",
+        "Hi there! How can I assist you with your university queries?",
+        "Greetings! What information are you looking for?"
+      ]
+    },
+    {
+      "tag": "admissions",
+      "category": "Admissions",
+      "patterns": [
+        "How do I apply?",
+        "What is the admission procedure?",
+        "How to get admission in the university?",
+        "Are admissions open?",
+        "When is the deadline to apply?",
+        "What are the steps for applying?",
+        "Can I apply online?"
+      ],
+      "responses": [
+        "You can apply through our online admissions portal on the university website. The deadline for the Fall semester is May 30th.",
+        "Admissions are currently open! Please visit the Admissions section of our website to fill out the application form."
+      ]
+    },
+    {
+      "tag": "fees",
+      "category": "Fee Structure",
+      "patterns": [
+        "What is the fee structure?",
+        "How much are the tuition fees?",
+        "Tell me about the course fees",
+        "How much does it cost?",
+        "Is it expensive to study here?",
+        "Fee details please"
+      ],
+      "responses": [
+        "The fee structure varies by course. On average, undergraduate programs cost up to ₹2 lakhs per semester. Please check our website for specific course fees."
+      ]
+    },
+    {
+      "tag": "courses",
+      "category": "Academics",
+      "patterns": [
+        "What courses are offered?",
+        "Which degrees do you have?",
+        "Tell me about the programs",
+        "Do you have computer science?",
+        "What subjects can I study?"
+      ],
+      "responses": [
+        "We offer a wide range of undergraduate and postgraduate programs including Computer Science, Engineering, Business Administration, Arts, and Sciences."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "category": "Campus Life",
+      "patterns": [
+        "Is hostel facility available?",
+        "Tell me about accommodation",
+        "Where do students live?",
+        "Do you have dorms?",
+        "What about hostels?"
+      ],
+      "responses": [
+        "Yes, we have separate hostel facilities for boys and girls with modern amenities, Wi-Fi, and 24/7 security. You can apply for accommodation after your admission is confirmed."
+      ]
+    },
+    {
+      "tag": "placements",
+      "category": "Career Services",
+      "patterns": [
+        "What about placements?",
+        "Do you provide jobs after graduation?",
+        "Who are the top recruiters?",
+        "How is the placement record?",
+        "Tell me about career services"
+      ],
+      "responses": [
+        "We have an active placement cell. Over 90% of our students get placed every year in top companies like Google, Microsoft, Amazon, and leading local firms."
+      ]
+    },
+    {
+      "tag": "location",
+      "category": "General",
+      "patterns": [
+        "Where are your campuses?",
+        "What is the location?",
+        "Where is the university located?",
+        "Tell me about the campus locations",
+        "Which cities are you in?"
+      ],
+      "responses": [
+        "Our campuses are located in Dubai, Nagpur, Hyderabad, and Pune."
+      ]
+    },
+    {
+      "tag": "facilities",
+      "category": "Campus Life",
+      "patterns": [
+        "What facilities are available?",
+        "Tell me about sports facilities",
+        "Do you have a gym?",
+        "What is dsrw?",
+        "What games can I play?",
+        "Tell me about extra curricular activities",
+        "Sports and games"
+      ],
+      "responses": [
+        "We have DSRW (Department of Sports, Recreation and Wellness) which includes excellent facilities like a gym, futsal court, football field, badminton courts, table tennis, volleyball, basketball, cricket grounds, and many more!"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "category": "General",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Thanks",
+        "Thank you"
+      ],
+      "responses": [
+        "Goodbye! Have a great day ahead.",
+        "You're welcome! Feel free to ask if you have more questions.",
+        "Glad I could help. Bye!"
+      ]
+    }
+  ]
+}

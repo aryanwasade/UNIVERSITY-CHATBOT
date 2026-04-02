@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Connect | AI Assistant</title>
+    <meta name="description" content="AI Assistant for Symbiosis International - Get answers to all your admissions, fees, and campus life queries.">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <div class="app-container">
+        <header class="chat-header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <div class="titles">
+                    <h1>Symbiosis International</h1>
+                    <span>AI Assistant</span>
+                </div>
+            </div>
+            <div class="status">
+                <span class="dot"></span> Online
+            </div>
+        </header>
+        
+        <main class="chat-window" id="chat-window">
+            <div class="message bot-message">
+                <div class="avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="message-wrapper">
+                    <div class="message-content">
+                        Hello! I'm the Symbiosis International Assistant. I can help you with questions about admissions, fees, courses, placements, and campus life. How can I assist you today?
+                    </div>
+                    <div class="message-meta">
+                        <span class="message-category">General</span>
+                        <span class="message-time">Just now</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <div class="typing-indicator hidden" id="typing-indicator">
+            <div class="avatar"><i class="fas fa-robot"></i></div>
+            <div class="dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+
+        <footer class="chat-input-area">
+            <form id="chat-form">
+                <input type="text" id="user-input" placeholder="Ask about admissions, fees, or courses..." autocomplete="off" required>
+                <button type="submit" id="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </form>
+            <div class="footer-credit">Powered by Advanced NLP similarity matching</div>
+        </footer>
+    </div>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
